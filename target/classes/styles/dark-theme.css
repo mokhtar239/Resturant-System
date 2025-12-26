@@ -1,0 +1,333 @@
+/* Restaurant Management System - Dark Theme */
+
+/* Color Variables (defined via -fx-* properties) */
+.root {
+    -fx-primary-color: #1a1a2e;
+    -fx-secondary-color: #16213e;
+    -fx-accent-color: #e94560;
+    -fx-success-color: #00bf63;
+    -fx-card-bg: #0f3460;
+    -fx-text-light: #eaeaea;
+    -fx-text-muted: #a0a0a0;
+    -fx-base: #1a1a2e;
+    -fx-background: #1a1a2e;
+    -fx-control-inner-background: #16213e;
+}
+
+/* Tab Pane Styling */
+.tab-pane .tab-header-area {
+    -fx-background-color: #16213e;
+}
+
+.tab {
+    -fx-background-color: #0f3460;
+    -fx-text-base-color: #eaeaea;
+}
+
+.tab:selected {
+    -fx-background-color: #e94560;
+}
+
+.tab-label {
+    -fx-text-fill: #eaeaea;
+}
+
+/* Scroll Pane */
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane > .corner {
+    -fx-background-color: #1a1a2e;
+}
+
+.scroll-bar {
+    -fx-background-color: #16213e;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #0f3460;
+    -fx-background-radius: 5;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #e94560;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .increment-arrow,
+.scroll-bar .decrement-arrow {
+    -fx-background-color: #a0a0a0;
+}
+
+/* List View */
+.list-view {
+    -fx-background-color: #16213e;
+    -fx-background-insets: 0;
+}
+
+.list-cell {
+    -fx-background-color: #16213e;
+    -fx-text-fill: #eaeaea;
+    -fx-padding: 10;
+}
+
+.list-cell:filled:selected {
+    -fx-background-color: #0f3460;
+}
+
+.list-cell:filled:hover {
+    -fx-background-color: #0f3460;
+}
+
+.list-cell:empty {
+    -fx-background-color: #16213e;
+}
+
+/* Table View */
+.table-view {
+    -fx-background-color: #16213e;
+    -fx-table-cell-border-color: #0f3460;
+}
+
+.table-view .filler {
+    -fx-background-color: #0f3460;
+}
+
+.table-view .column-header {
+    -fx-background-color: #0f3460;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #0f3460;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #eaeaea;
+    -fx-font-weight: bold;
+}
+
+.table-view .table-cell {
+    -fx-text-fill: #eaeaea;
+    -fx-alignment: CENTER-LEFT;
+    -fx-padding: 5 10;
+}
+
+.table-row-cell {
+    -fx-background-color: #16213e;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #1a1a2e;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #0f3460;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #0f3460;
+}
+
+/* Text Field */
+.text-field {
+    -fx-background-color: #16213e;
+    -fx-text-fill: #eaeaea;
+    -fx-prompt-text-fill: #a0a0a0;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #0f3460;
+    -fx-padding: 10;
+}
+
+.text-field:focused {
+    -fx-border-color: #e94560;
+}
+
+/* Combo Box */
+.combo-box {
+    -fx-background-color: #16213e;
+    -fx-background-radius: 8;
+}
+
+.combo-box .list-cell {
+    -fx-text-fill: #eaeaea;
+    -fx-background-color: #16213e;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: #16213e;
+}
+
+.combo-box-popup .list-cell {
+    -fx-background-color: #16213e;
+    -fx-text-fill: #eaeaea;
+}
+
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: #0f3460;
+}
+
+.combo-box .arrow-button {
+    -fx-background-color: #0f3460;
+}
+
+.combo-box .arrow {
+    -fx-background-color: #eaeaea;
+}
+
+/* Spinner */
+.spinner {
+    -fx-background-color: #16213e;
+}
+
+.spinner .text-field {
+    -fx-background-color: #16213e;
+}
+
+.spinner .increment-arrow-button,
+.spinner .decrement-arrow-button {
+    -fx-background-color: #0f3460;
+}
+
+.spinner .increment-arrow-button .increment-arrow,
+.spinner .decrement-arrow-button .decrement-arrow {
+    -fx-background-color: #eaeaea;
+}
+
+/* Separator */
+.separator {
+    -fx-background-color: #0f3460;
+}
+
+.separator .line {
+    -fx-border-color: #0f3460;
+}
+
+/* Check Box */
+.check-box {
+    -fx-text-fill: #eaeaea;
+}
+
+.check-box .box {
+    -fx-background-color: #16213e;
+    -fx-border-color: #0f3460;
+    -fx-border-radius: 3;
+}
+
+.check-box:selected .box {
+    -fx-background-color: #e94560;
+}
+
+.check-box .mark {
+    -fx-background-color: #eaeaea;
+}
+
+/* Label */
+.label {
+    -fx-text-fill: #eaeaea;
+}
+
+/* Button */
+.button {
+    -fx-background-color: #0f3460;
+    -fx-text-fill: #eaeaea;
+    -fx-background-radius: 8;
+    -fx-padding: 10 20;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #e94560;
+}
+
+.button:pressed {
+    -fx-background-color: #c93a52;
+}
+
+/* Primary Button */
+.button-primary {
+    -fx-background-color: #e94560;
+}
+
+.button-primary:hover {
+    -fx-background-color: #ff5a75;
+}
+
+/* Success Button */
+.button-success {
+    -fx-background-color: #00bf63;
+}
+
+.button-success:hover {
+    -fx-background-color: #00d970;
+}
+
+/* Dialog Pane */
+.dialog-pane {
+    -fx-background-color: #16213e;
+}
+
+.dialog-pane .content.label {
+    -fx-text-fill: #eaeaea;
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: #0f3460;
+}
+
+.dialog-pane .header-panel .label {
+    -fx-text-fill: #eaeaea;
+}
+
+/* Alert */
+.alert .dialog-pane {
+    -fx-background-color: #16213e;
+}
+
+/* Tooltip */
+.tooltip {
+    -fx-background-color: #0f3460;
+    -fx-text-fill: #eaeaea;
+    -fx-background-radius: 5;
+    -fx-padding: 8;
+}
+
+/* Context Menu */
+.context-menu {
+    -fx-background-color: #16213e;
+}
+
+.menu-item {
+    -fx-background-color: transparent;
+}
+
+.menu-item .label {
+    -fx-text-fill: #eaeaea;
+}
+
+.menu-item:hover {
+    -fx-background-color: #0f3460;
+}
+
+/* Progress Bar */
+.progress-bar {
+    -fx-background-color: #16213e;
+}
+
+.progress-bar .bar {
+    -fx-background-color: #e94560;
+}
+
+.progress-bar .track {
+    -fx-background-color: #0f3460;
+}
